@@ -1,0 +1,12 @@
+<%- include('./commons/head.ejs') %>
+<body>
+    <%- include('./commons/nav.ejs') %>
+    <form action="/new" method="POST">
+        <label for="name">Author Name</label>
+        <input type="text" name="name" id="auhtor" placeholder="Joh Due" required>
+        <label for="message">Massage</label>
+        <input type="text" name="message" id="message" placeholder="leave your massage">
+        <button type="submit">submit</button>
+    </form>
+</body>
+</html>

@@ -1,0 +1,19 @@
+<%- include('./commons/head.ejs') %>
+<body>
+    <%- include('./commons/nav.ejs') %>
+
+    <div class="message-board">
+        <% messages.forEach(msg=>{ %>
+            <div class="message-card">
+                <h3><%= msg.user %></h3>
+                <hr>
+                <p><%= msg.text %></p>
+                <small><%= msg.added%></small>
+
+            </div>
+       <% })%>
+    </div>
+    <button> <a href="/new">+ create</a> </button>
+    
+</body>
+</html>
